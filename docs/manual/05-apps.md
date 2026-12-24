@@ -10,9 +10,9 @@ Prefere sempre janelas? Desligue **Abrir os apps dentro da ilha**. O Escritório
 
 ![App E-mail](../imagens/app-email.png)
 
-1. Aperte **Adicionar conta** e escolha o serviço. Como pegar a senha está no [capítulo 2](02-contas-e-programas.md#gmail).
-2. Para o Jarvis poder usar a conta, abra os **Ajustes** dela e libere. **Toda conta começa fechada para ele.**
-3. Para um modelo da nuvem ler o texto dos e-mails, ligue isso também na conta. Vem desligado.
+1. Aperte **Adicionar conta**, escolha o serviço, preencha e aperte **Ligar conta**. Como pegar a senha está no [capítulo 2](02-contas-e-programas.md#gmail).
+2. Para o Jarvis poder usar a conta, abra os **Ajustes** dela e ligue **O Jarvis pode usar esta conta**. **Toda conta começa fechada para ele.**
+3. Para um modelo da nuvem ler o texto dos e-mails, ligue também **Modelos da nuvem podem ler o texto**. Vem desligado.
 
 Ele lista, lê, procura e escreve rascunhos. Para enviar, arquivar, marcar ou mandar para a lixeira, mostra um cartão toda vez. Ele não apaga de vez.
 
@@ -20,10 +20,10 @@ Ele lista, lê, procura e escreve rascunhos. Para enviar, arquivar, marcar ou ma
 
 Diga "limpa meus e-mails" ou abra **Limpeza**. Regras de fábrica: códigos de verificação, universidade, alertas e propaganda (vai para a lixeira depois de 30 dias).
 
-- **Primeiro ele só mostra a lista.** Nada muda.
+- **Primeiro ele só mostra a lista.** Nada muda. Na tela, o botão é **Simular**.
 - Só depois do seu sim ele move.
 - E-mail com estrela fica. Você pode dizer "nunca mexa nos da loja X".
-- **Desfazer** traz de volta a última limpeza. O Gmail esvazia a lixeira sozinho depois de 30 dias.
+- **Desfazer a última** traz de volta a última limpeza. O Gmail esvazia a lixeira sozinho depois de 30 dias.
 - A **limpeza completa** olha todas as pastas. O que sairia de pastas suas vem desligado.
 - A caixa do domínio próprio não tem limpeza.
 
@@ -43,13 +43,13 @@ O Jarvis avisa quem escreveu. Ele **não escreve nem envia**: isso é com você.
 - "A Bia é importante": ele avisa dela primeiro.
 - "Silencia o zap" ou "para de avisar da Bia".
 - "Tem mensagem?" lê o que chegou. Só o começo das mensagens longas, e só com o app aberto.
-- As mensagens só vão para o modelo deste PC. Com um modelo da nuvem, o WhatsApp não funciona.
+- As mensagens só vão para o modelo deste PC. Com um modelo da nuvem, ele não lê nem silencia: só abre a janela.
 - O WhatsApp não considera oficial o navegador do Jarvis. Ele pode mostrar um alerta ou restringir a conta.
 - Para sair: nos ajustes, **Sair e apagar o login deste PC**. No celular, tire o PC dos aparelhos.
 
 ## Calendário
 
-Abra em **Apps > Calendário**, ou diga "abre o calendário". **Marcar** cria um compromisso no dia escolhido. Clique num compromisso para mudar. O **×** apaga na hora, sem perguntar.
+Abra em **Apps > Calendário**. Dizer "abre o calendário" mostra o calendário no relógio. Com o relógio desligado, abre a janela. Para o app, peça "abre o app do calendário". **Marcar** cria um compromisso no dia escolhido. Clique num compromisso para mudar. O **×** apaga na hora, sem perguntar.
 
 Com o relógio ligado, o calendário aparece em cima dele. Mostra os feriados nacionais e abre sozinho 10 minutos antes de um compromisso.
 

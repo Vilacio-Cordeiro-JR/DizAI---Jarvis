@@ -62,7 +62,7 @@ No plano grátis do Gemini, o Google usa o que recebe para melhorar os produtos 
 
 **Nunca vão para a nuvem:** WhatsApp, sensores do PC, lembranças particulares e a parte particular da memória base. O som do microfone também não sai.
 
-A tela e os arquivos não vão, a não ser que você escolha a nuvem para a **Visão**, ou peça ao Claude que trabalhe numa pasta.
+A tela e os arquivos vão para a nuvem em três casos: você escolhe a nuvem para a **Visão**; você liga a visão sem o modelo deste PC (o principal é da nuvem); ou pede ao Claude que trabalhe numa pasta.
 
 ## Se outras pessoas usam o agente pelo servidor
 

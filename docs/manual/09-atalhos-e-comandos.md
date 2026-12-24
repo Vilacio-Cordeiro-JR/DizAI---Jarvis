@@ -2,7 +2,7 @@
 
 Estas frases funcionam **na hora**, sem o modelo pensar. Valem escritas ou faladas. A frase tem de ser simples. "Abre o Word e escreve uma carta" vai para o modelo.
 
-Para teclado, mouse, volume, apps e bloqueio, ligue **Permitir que o agente controle o PC**.
+Para teclado, mouse, volume, música, apps e bloqueio, ligue **Permitir que o agente controle o PC**.
 
 ## Tela e navegação
 
@@ -55,6 +55,6 @@ Para teclado, mouse, volume, apps e bloqueio, ligue **Permitir que o agente cont
 
 ## Sem dizer o nome
 
-Depois de **Ensinar minha voz**, os comandos acima funcionam sem chamar o Jarvis, quando ele reconhece você. Comandos muito curtos, como "pausa", ainda pedem o nome. Durante uma chamada (Teams, Zoom, Discord e outros), ele não faz comandos sem o nome.
+Depois de **Ensinar minha voz**, os comandos de tela, som, música, abrir e cronômetro funcionam sem chamar o Jarvis, quando ele reconhece você. O resto, como trocar quem responde, pede o nome. Comandos muito curtos, como "pausa", ainda pedem o nome. Durante uma chamada (Teams, Zoom, Discord e outros), ele não faz comandos sem o nome.
 
 [Voltar ao índice](README.md)

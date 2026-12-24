@@ -35,7 +35,7 @@ No próprio Jarvis esta lista está no painel, na aba **Guia**. Ela mostra o que
 Conversar, usar as skills e ver a tela com um modelo que roda aqui, sem internet e sem mandar nada para fora.
 
 - **Preço:** Grátis. O modelo ocupa uns 7,6 GB no disco e pede uma placa de vídeo de 8 GB.
-- **Sem ele:** A conversa precisa da Groq, do Gemini ou do Claude. Ver a tela, ler janelas e os assuntos Local Only (WhatsApp, sensores) ficam fora.
+- **Sem ele:** A conversa precisa da Groq, do Gemini ou do Claude. Os assuntos Local Only (WhatsApp, sensores) ficam fora. Se você ligar a visão sem ele, as imagens vão para a nuvem.
 - **Onde preencher:** Painel, Modelos, cartão Neste PC.
 - **Onde o segredo fica:** Não há segredo para guardar.
 - **O que sai do PC:** Nada. Só o download do modelo.
@@ -119,7 +119,7 @@ Ver, buscar, responder e arrumar os e-mails do Gmail no app E-mail.
 
 1. Na conta Google, ligue a verificação em duas etapas.
 2. Abra a página Senhas de app, crie uma com o nome Jarvis e copie as 16 letras.
-3. No app E-mail, em Adicionar conta, escolha Gmail e cole a senha de app. Não use a sua senha normal.
+3. No app E-mail, em Adicionar conta, escolha Gmail. Escreva o seu endereço, cole a senha de app e aperte Ligar conta. Não use a sua senha normal.
 
 **Links oficiais:** [Criar a senha de app](https://myaccount.google.com/apppasswords) · [Ver a ajuda](https://support.google.com/accounts/answer/185833?hl=pt-BR)
 
@@ -138,7 +138,7 @@ Ver, buscar, responder e arrumar os e-mails da Microsoft no app E-mail.
 1. No site do Entra, abra App registrations (Registros de aplicativo) e aperte New registration.
 2. Nome: Jarvis. Em tipos de conta, escolha a opção que inclui qualquer diretório e as contas pessoais da Microsoft. Aperte Register.
 3. Em Authentication (Autenticação), ligue Allow public client flows (Permitir fluxos de cliente público) e salve.
-4. Copie o Application (client) ID e cole no app E-mail, em Adicionar conta, Outlook.
+4. Copie o Application (client) ID. No app E-mail, em Adicionar conta, Outlook, cole em ID do aplicativo (cliente) e aperte Ligar conta.
 5. O app mostra um código: digite-o na página da Microsoft e entre na sua conta.
 
 **Links oficiais:** [Registrar o aplicativo](https://entra.microsoft.com/) · [Ver a ajuda (em inglês)](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app)
@@ -158,7 +158,7 @@ Ligar ao app E-mail uma conta do Yahoo, do iCloud ou de qualquer serviço com IM
 1. Yahoo: em Segurança da conta, crie uma senha de app.
 2. iCloud: na conta Apple, com a autenticação de dois fatores ligada, abra Senhas específicas de apps e gere uma.
 3. Outro serviço: procure na ajuda dele os servidores IMAP e SMTP.
-4. No app E-mail, em Adicionar conta, escolha o serviço e cole a senha.
+4. No app E-mail, em Adicionar conta, escolha o serviço. Escreva o seu endereço, cole a senha e aperte Ligar conta.
 
 **Links oficiais:** [Yahoo: criar a senha](https://login.yahoo.com/account/security) · [Yahoo: ajuda](https://help.yahoo.com/kb/SLN15241.html) · [iCloud: criar a senha](https://account.apple.com/) · [iCloud: ajuda](https://support.apple.com/en-us/102654)
 
@@ -194,7 +194,7 @@ Ver as suas notificações e deixar o Jarvis ler e mexer nos repositórios que v
 
 1. Repositórios: abra a página do token, escolha Only select repositories, marque os repositórios e aperte Generate token.
 2. Notificações: é outro token. Na página dele, marque só notifications e aperte Generate token.
-3. No app GitHub, em Ajustes, cole cada um no seu campo. Dá para usar só um dos dois.
+3. No app GitHub, em Ajustes, cole cada um no seu campo e aperte Ligar token. Dá para usar só um dos dois.
 
 **Links oficiais:** [Token de repositórios](https://github.com/settings/personal-access-tokens/new?name=Jarvis&expires_in=90&contents=write&issues=write&pull_requests=write) · [Token de notificações](https://github.com/settings/tokens/new?scopes=notifications&description=Jarvis) · [Criar uma conta](https://github.com/signup) · [Ver a ajuda (em inglês)](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
 

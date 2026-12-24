@@ -51,6 +51,10 @@ Para o cérebro, escolha um:
 
 O **CRIAR_ATALHO.bat** põe o ícone na área de trabalho. O passo a passo, com atualizar e desinstalar, está em [Instalar](docs/manual/01-instalar.md).
 
+## E-mail
+
+Abra o painel, aba **Apps**, **E-mail**, e aperte **Adicionar conta**. O passo a passo de cada serviço, inclusive o registro que o Outlook pede, está em [Contas e programas](docs/manual/02-contas-e-programas.md#gmail).
+
 ## Requisitos
 
 - Windows. Partes do código rodam no Linux, só para os testes.
@@ -62,7 +66,7 @@ O **CRIAR_ATALHO.bat** põe o ícone na área de trabalho. O passo a passo, com 
 
 - **Fica no PC:** memórias, agenda, notas e contas. O som do microfone não é gravado nem sai daqui.
 - **Sai do PC** o texto da conversa, só se você escolher um modelo da nuvem. Antes, um filtro tira senhas e chaves. Ele ajuda, mas não é perfeito.
-- **Nunca vão à nuvem para conversar:** as lembranças marcadas como particulares, os sensores e as mensagens do WhatsApp. A tela, só se você escolher uma visão da nuvem.
+- **Nunca vão à nuvem para conversar:** as lembranças marcadas como particulares, os sensores e as mensagens do WhatsApp. A tela, só se você ligar a visão e ela for da nuvem (escolhida, ou porque o modelo principal é da nuvem).
 - **Não há telemetria** nem servidor do projeto.
 - **Ponto fraco conhecido:** as chaves da nuvem ficam em texto puro em `config_agente.json`. Não compartilhe esse arquivo.
 

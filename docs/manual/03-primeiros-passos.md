@@ -6,7 +6,13 @@ Sem um cérebro, o Jarvis fica em **modo eco**: ele só repete o que você escre
 
 1. Clique no ícone perto do relógio do Windows. O painel abre.
 2. Na aba **Guia**, escolha um cérebro e siga os passos.
-3. Na aba **Modelos**, aperte **Salvar conexões**. **Testar o modelo** faz uma pergunta curta. A resposta aparece num aviso no painel e fica na aba **Registro**.
+3. Guarde a escolha, conforme o cérebro:
+   - **Ollama:** na aba **Modelos**, ligue **Usar o modelo deste PC**.
+   - **Groq:** cole a chave no cartão **Nuvem** e aperte **Salvar conexões**.
+   - **Gemini:** cole a chave no cartão **Gemini**, aperte **Salvar o Gemini** e escolha **Gemini** em **Conversa**.
+   - **Claude:** na ilha, aba **Conversa**, escolha **Claude** e aperte **Entrar**.
+
+Na aba **Modelos**, **Testar o modelo** faz uma pergunta curta. A resposta aparece num aviso no painel e fica na aba **Registro**.
 
 ![Aba Modelos](../imagens/painel-modelos.png)
 
@@ -42,7 +48,7 @@ Antes de fazer algo que não dá para desfazer, o Jarvis pergunta. A ilha mostra
 
 ![Pedido de permissão](../imagens/ilha-pedido.png)
 
-Leia e aperte **Permitir** ou **Negar**. Sem resposta, a ação é recusada (o agente espera uns 60 segundos). Sem a ilha, a pergunta vem numa caixa do Windows.
+Leia e aperte **Permitir** ou **Negar**. Sem resposta, a ação é recusada. O pedido mostra quantos segundos faltam. Sem a ilha, a pergunta vem numa caixa do Windows.
 
 ## Deixar o Jarvis mexer no PC
 
