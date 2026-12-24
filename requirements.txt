@@ -1,0 +1,22 @@
+# A unica lista do que o agente precisa (dependencias.py le daqui). "opcional": se nao instalar, o agente abre sem isso.
+# Conferido no PyPI em 24/12/2026: tudo tem versao pronta para o Python 3.11 a 3.14 no Windows de 64 bits.
+openai>=1
+python-dotenv
+tzdata
+Pillow
+pystray
+numpy
+pyautogui                   # opcional: usar o teclado, o mouse e a tela
+comtypes; sys_platform == "win32"  # opcional: ler os botoes das janelas (skills/_comum/janelas.py)
+pyperclip                   # opcional: digitar com acentos
+opencv-python               # opcional: ver videos e montar os criados
+pypdf                       # opcional: ler PDF
+python-docx                 # opcional: ler Word
+openpyxl                    # opcional: ler Excel
+PySide6-Essentials>=6.8     # opcional: o painel e a ilha
+PySide6-WebEngine>=6.8      # opcional: a janela do WhatsApp (uns 175 MB). Traz o PySide6-Addons e deixa o Essentials na mesma versao
+sherpa-onnx>=1.13.8,<2      # opcional: a voz. O 2 nao fala portugues com a voz que usamos, e o 1 nao tem versao para o Python 3.15
+sounddevice                 # opcional: a voz
+pywebrtc-audio              # opcional: tira a voz do agente do microfone (voz/eco.py); sem ele, o som passa direto
+edge-tts>=7                 # opcional: a voz do Microsoft Edge (voz/fala.py); precisa de internet
+miniaudio                   # opcional: abre o MP3 que o Edge manda

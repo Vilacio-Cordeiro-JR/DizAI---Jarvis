@@ -1,0 +1,9 @@
+# O Git do Windows troca o fim das linhas ao clonar. Aqui ele não troca: o que está no repositório é o que chega no PC.
+* text=auto eol=lf
+# .bat: sempre CRLF, byte a byte. Com LF, o cmd erra os "goto"
+*.bat -text
+# .ps1 com acentos: o PowerShell 5.1 precisa do BOM, e fica em CRLF
+*.ps1 -text
+*.zip binary
+*.png binary
+*.ico binary

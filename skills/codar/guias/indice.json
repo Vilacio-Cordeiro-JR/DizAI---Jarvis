@@ -1,0 +1,524 @@
+{
+ "origem": "ecc 2.2.3, https://github.com/affaan-m/ecc, commit 40de59afeb0e345d880c9847ee7e4abaf77a918e, licenca MIT em ecc/LICENSE",
+ "tipos": {
+  "criar": [
+   "ecc/tdd-guide.md"
+  ],
+  "corrigir": [
+   "ecc/silent-failure-hunter.md"
+  ],
+  "revisar": [
+   "ecc/code-reviewer.md",
+   "ecc/security-reviewer.md"
+  ],
+  "refatorar": [
+   "ecc/refactor-cleaner.md"
+  ],
+  "planejar": [
+   "ecc/planner.md",
+   "ecc/architect.md"
+  ]
+ },
+ "base": [
+  "ecc/planner.md",
+  "ecc/architect.md",
+  "ecc/code-explorer.md",
+  "ecc/tdd-guide.md",
+  "ecc/code-reviewer.md",
+  "ecc/security-reviewer.md",
+  "ecc/security-review.md",
+  "ecc/error-handling.md",
+  "ecc/build-error-resolver.md",
+  "ecc/silent-failure-hunter.md",
+  "ecc/performance-optimizer.md",
+  "ecc/refactor-cleaner.md",
+  "ecc/pr-test-analyzer.md",
+  "ecc/verification-loop.md",
+  "ecc/coding-standards.md",
+  "ecc/design-system.md",
+  "ecc/git-workflow.md"
+ ],
+ "assuntos": {
+  "csharp": {
+   "nome": "C#/.NET",
+   "extensoes": [
+    ".cs",
+    ".csproj",
+    ".sln"
+   ],
+   "palavras": "c#|csharp|\\.net|dotnet|winforms|wpf|asp\\.net",
+   "padroes": [
+    "ecc/dotnet-patterns.md"
+   ],
+   "revisao": [
+    "ecc/csharp-reviewer.md"
+   ],
+   "testes": [
+    "ecc/csharp-testing.md"
+   ]
+  },
+  "maui": {
+   "nome": "MAUI/Blazor",
+   "extensoes": [
+    ".razor",
+    ".xaml"
+   ],
+   "palavras": "maui|blazor|razor",
+   "arquivos": {
+    "*.csproj": "UseMaui|Sdk\\.Razor|AspNetCore\\.Components"
+   },
+   "padroes": [
+    "nossos/maui-blazor.md"
+   ]
+  },
+  "python": {
+   "nome": "Python",
+   "extensoes": [
+    ".py",
+    ".pyw"
+   ],
+   "palavras": "python|tkinter|pyside\\d?",
+   "padroes": [
+    "ecc/python-patterns.md"
+   ],
+   "revisao": [
+    "ecc/python-reviewer.md"
+   ],
+   "testes": [
+    "ecc/python-testing.md"
+   ]
+  },
+  "fastapi": {
+   "nome": "FastAPI",
+   "palavras": "fastapi",
+   "arquivos": {
+    "requirements*.txt": "^fastapi",
+    "pyproject.toml": "fastapi"
+   },
+   "padroes": [
+    "ecc/fastapi-patterns.md"
+   ],
+   "revisao": [
+    "ecc/fastapi-reviewer.md"
+   ]
+  },
+  "django": {
+   "nome": "Django",
+   "palavras": "django",
+   "arquivos": {
+    "requirements*.txt": "django\\b",
+    "manage.py": "django"
+   },
+   "padroes": [
+    "ecc/django-patterns.md"
+   ],
+   "revisao": [
+    "ecc/django-reviewer.md"
+   ]
+  },
+  "qml": {
+   "nome": "QML/Qt",
+   "extensoes": [
+    ".qml"
+   ],
+   "palavras": "qml|qt quick|qt",
+   "padroes": [
+    "nossos/qml.md"
+   ]
+  },
+  "windows": {
+   "nome": "Scripts de Windows",
+   "extensoes": [
+    ".bat",
+    ".cmd",
+    ".ps1",
+    ".psm1"
+   ],
+   "palavras": "\\.?bat|batch|powershell|ps1",
+   "padroes": [
+    "nossos/windows-scripts.md"
+   ]
+  },
+  "workers": {
+   "nome": "Cloudflare Workers",
+   "palavras": "cloudflare|workers?|wrangler",
+   "arquivos": {
+    "wrangler.*": "main|name"
+   },
+   "padroes": [
+    "nossos/cloudflare-workers.md"
+   ]
+  },
+  "typescript": {
+   "nome": "JavaScript/TypeScript",
+   "extensoes": [
+    ".ts",
+    ".tsx",
+    ".js",
+    ".jsx",
+    ".mjs",
+    ".cjs"
+   ],
+   "palavras": "typescript|javascript|js|ts|node(?:\\.?js)?",
+   "padroes": [
+    "ecc/typescript-patterns.md"
+   ],
+   "revisao": [
+    "ecc/typescript-reviewer.md"
+   ]
+  },
+  "react": {
+   "nome": "React",
+   "extensoes": [
+    ".tsx",
+    ".jsx"
+   ],
+   "palavras": "react",
+   "arquivos": {
+    "package.json": "\"react\""
+   },
+   "padroes": [
+    "ecc/react-patterns.md",
+    "ecc/react-performance.md"
+   ],
+   "revisao": [
+    "ecc/react-reviewer.md"
+   ],
+   "testes": [
+    "ecc/react-testing.md"
+   ]
+  },
+  "react-native": {
+   "nome": "React Native",
+   "palavras": "react native|expo",
+   "arquivos": {
+    "package.json": "\"react-native\""
+   },
+   "padroes": [
+    "ecc/react-native-patterns.md"
+   ],
+   "revisao": [
+    "ecc/react-reviewer.md"
+   ]
+  },
+  "next": {
+   "nome": "Next.js",
+   "palavras": "next(?:\\.?js)",
+   "arquivos": {
+    "package.json": "\"next\""
+   },
+   "padroes": [
+    "ecc/nextjs-turbopack.md"
+   ]
+  },
+  "vue": {
+   "nome": "Vue",
+   "extensoes": [
+    ".vue"
+   ],
+   "palavras": "vue|nuxt",
+   "arquivos": {
+    "package.json": "\"vue\""
+   },
+   "padroes": [
+    "ecc/vue-patterns.md"
+   ],
+   "revisao": [
+    "ecc/vue-reviewer.md"
+   ]
+  },
+  "angular": {
+   "nome": "Angular",
+   "palavras": "angular",
+   "arquivos": {
+    "package.json": "@angular/core"
+   },
+   "padroes": [
+    "ecc/angular-developer.md"
+   ]
+  },
+  "front": {
+   "nome": "Front-end",
+   "extensoes": [
+    ".html",
+    ".css",
+    ".scss"
+   ],
+   "palavras": "html|css|front-?end|site|landing page",
+   "padroes": [
+    "ecc/frontend-patterns.md",
+    "ecc/frontend-design-direction.md",
+    "ecc/accessibility.md"
+   ],
+   "testes": [
+    "ecc/e2e-testing.md"
+   ]
+  },
+  "api": {
+   "nome": "APIs e web services",
+   "palavras": "api|apis|rest|web ?services?|webhook|endpoint|back-?end",
+   "padroes": [
+    "ecc/api-design.md",
+    "ecc/backend-patterns.md"
+   ]
+  },
+  "sql": {
+   "nome": "Bancos de dados",
+   "extensoes": [
+    ".sql"
+   ],
+   "palavras": "sql|banco de dados|migracao|migracoes|migration",
+   "padroes": [
+    "ecc/database-migrations.md"
+   ],
+   "revisao": [
+    "ecc/database-reviewer.md"
+   ]
+  },
+  "postgres": {
+   "nome": "PostgreSQL",
+   "palavras": "postgres(?:ql)?|supabase",
+   "padroes": [
+    "ecc/postgres-patterns.md"
+   ],
+   "revisao": [
+    "ecc/database-reviewer.md"
+   ]
+  },
+  "mysql": {
+   "nome": "MySQL",
+   "palavras": "mysql|mariadb",
+   "padroes": [
+    "ecc/mysql-patterns.md"
+   ],
+   "revisao": [
+    "ecc/database-reviewer.md"
+   ]
+  },
+  "redis": {
+   "nome": "Redis",
+   "palavras": "redis",
+   "padroes": [
+    "ecc/redis-patterns.md"
+   ]
+  },
+  "docker": {
+   "nome": "Docker",
+   "palavras": "docker|container|compose",
+   "arquivos": {
+    "Dockerfile": "FROM",
+    "docker-compose*.y*ml": "services"
+   },
+   "padroes": [
+    "ecc/docker-patterns.md",
+    "ecc/deployment-patterns.md"
+   ]
+  },
+  "desktop": {
+   "nome": "Testes de telas do Windows",
+   "palavras": "pywinauto|ui automation|teste de tela",
+   "padroes": [
+    "ecc/windows-desktop-e2e.md"
+   ]
+  },
+  "mcp": {
+   "nome": "Servidores MCP",
+   "palavras": "mcp",
+   "padroes": [
+    "ecc/mcp-server-patterns.md"
+   ]
+  },
+  "java": {
+   "nome": "Java",
+   "extensoes": [
+    ".java"
+   ],
+   "palavras": "java",
+   "padroes": [
+    "ecc/java-coding-standards.md"
+   ],
+   "revisao": [
+    "ecc/java-reviewer.md"
+   ]
+  },
+  "spring": {
+   "nome": "Spring Boot",
+   "palavras": "spring(?: ?boot)?",
+   "arquivos": {
+    "pom.xml": "spring-boot",
+    "build.gradle*": "spring"
+   },
+   "padroes": [
+    "ecc/springboot-patterns.md"
+   ],
+   "revisao": [
+    "ecc/java-reviewer.md"
+   ]
+  },
+  "kotlin": {
+   "nome": "Kotlin",
+   "extensoes": [
+    ".kt",
+    ".kts"
+   ],
+   "palavras": "kotlin",
+   "padroes": [
+    "ecc/kotlin-patterns.md"
+   ],
+   "revisao": [
+    "ecc/kotlin-reviewer.md"
+   ],
+   "testes": [
+    "ecc/kotlin-testing.md"
+   ]
+  },
+  "go": {
+   "nome": "Go",
+   "extensoes": [
+    ".go"
+   ],
+   "palavras": "golang|em go|go",
+   "padroes": [
+    "ecc/golang-patterns.md"
+   ],
+   "revisao": [
+    "ecc/go-reviewer.md"
+   ],
+   "testes": [
+    "ecc/golang-testing.md"
+   ]
+  },
+  "rust": {
+   "nome": "Rust",
+   "extensoes": [
+    ".rs"
+   ],
+   "palavras": "rust",
+   "padroes": [
+    "ecc/rust-patterns.md"
+   ],
+   "revisao": [
+    "ecc/rust-reviewer.md"
+   ],
+   "testes": [
+    "ecc/rust-testing.md"
+   ]
+  },
+  "cpp": {
+   "nome": "C++",
+   "extensoes": [
+    ".cpp",
+    ".cc",
+    ".cxx",
+    ".hpp",
+    ".c",
+    ".h",
+    ".ino"
+   ],
+   "palavras": "c\\+\\+|cpp|arduino",
+   "padroes": [
+    "ecc/cpp-coding-standards.md"
+   ],
+   "revisao": [
+    "ecc/cpp-reviewer.md"
+   ],
+   "testes": [
+    "ecc/cpp-testing.md"
+   ]
+  },
+  "php": {
+   "nome": "PHP",
+   "extensoes": [
+    ".php"
+   ],
+   "palavras": "php",
+   "revisao": [
+    "ecc/php-reviewer.md"
+   ]
+  },
+  "laravel": {
+   "nome": "Laravel",
+   "palavras": "laravel",
+   "arquivos": {
+    "composer.json": "laravel/framework"
+   },
+   "padroes": [
+    "ecc/laravel-patterns.md"
+   ],
+   "revisao": [
+    "ecc/php-reviewer.md"
+   ]
+  },
+  "ruby": {
+   "nome": "Ruby",
+   "extensoes": [
+    ".rb"
+   ],
+   "palavras": "ruby|rails",
+   "padroes": [
+    "ecc/rails-patterns.md"
+   ],
+   "revisao": [
+    "ecc/ruby-reviewer.md"
+   ]
+  },
+  "swift": {
+   "nome": "Swift",
+   "extensoes": [
+    ".swift"
+   ],
+   "palavras": "swift|swiftui|ios",
+   "padroes": [
+    "ecc/swiftui-patterns.md",
+    "ecc/swift-concurrency-6-2.md"
+   ],
+   "revisao": [
+    "ecc/swift-reviewer.md"
+   ]
+  },
+  "dart": {
+   "nome": "Dart/Flutter",
+   "extensoes": [
+    ".dart"
+   ],
+   "palavras": "dart|flutter",
+   "padroes": [
+    "ecc/dart-flutter-patterns.md"
+   ],
+   "revisao": [
+    "ecc/flutter-reviewer.md"
+   ]
+  },
+  "fsharp": {
+   "nome": "F#",
+   "extensoes": [
+    ".fs",
+    ".fsx"
+   ],
+   "palavras": "f#|fsharp",
+   "revisao": [
+    "ecc/fsharp-reviewer.md"
+   ],
+   "testes": [
+    "ecc/fsharp-testing.md"
+   ]
+  },
+  "godot": {
+   "nome": "Godot/GDScript",
+   "extensoes": [
+    ".gd",
+    ".tscn"
+   ],
+   "palavras": "godot|gdscript",
+   "padroes": [
+    "ecc/godot-patterns.md"
+   ],
+   "revisao": [
+    "ecc/gdscript-reviewer.md"
+   ],
+   "testes": [
+    "ecc/godot-testing.md"
+   ]
+  }
+ }
+}

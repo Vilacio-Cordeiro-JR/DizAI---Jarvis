@@ -1,0 +1,40 @@
+# O que é da pessoa nunca vai para o repositório. Confira antes de publicar: python ferramentas/verificar_segredos.py
+
+# chaves e configuração (a configuração guarda as chaves em texto puro; .bak, .quebrado e .tmp são cópias dela)
+.env*
+env.txt
+config_agente.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# memórias, conversas, contas, agenda, registros, capturas: tudo o que o agente aprende e guarda (model/arquivo.py)
+dados/
+*.bak
+*.quebrado*
+*.tmp
+*.log
+*.db
+*.sqlite*
+minha_voz.npy
+
+# uma skill pela metade, enquanto é importada (model/ia/skills.py)
+skills/.nova_*/
+
+# programas baixados à parte (o PresentMon, model/pc/fps.py) e cópias de segurança
+ferramentas/*.exe
+_backups/
+
+# do Python, dos editores e do sistema
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.claude/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

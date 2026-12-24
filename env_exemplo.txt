@@ -1,0 +1,17 @@
+# Opcional: o jeito normal e o painel, aba Modelos. O que esta aqui vale enquanto o painel nao tiver outra coisa salva.
+# Para usar, copie este arquivo com o nome .env (so isso, sem .txt no fim) e preencha. O .env tem as suas chaves: nunca o publique.
+
+# IA na nuvem, com API no formato da OpenAI (a da Groq e gratis: console.groq.com). Sem API_KEY, a nuvem fica desligada (modo eco).
+API_URL=https://api.groq.com/openai/v1
+API_KEY=SUA_CHAVE_PESSOAL
+MODELO=openai/gpt-oss-20b
+#MODELO_VISAO=
+
+# Gemini (gratis: aistudio.google.com)
+#GEMINI_API_KEY=
+
+# Servidor de conversas (ServerDizAI). So para falar com outras pessoas
+SERVIDOR_HOST=127.0.0.1
+SERVIDOR_PORTA=9060
+AGENTE_NOME=Jarvis
+SERVIDOR_API_KEY=
