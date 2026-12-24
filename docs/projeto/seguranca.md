@@ -6,13 +6,13 @@ O que o Jarvis protege, o que ele não protege, o que sai do PC e onde cada segr
 
 | Ameaça | O que existe |
 |---|---|
-| O modelo erra ou é enganado por um texto (site, e-mail, arquivo, tela) | texto de fora vai marcado como conteúdo; o que envia, apaga ou muda algo fora do PC mostra um cartão com o texto inteiro; sem resposta, é não |
+| O modelo erra ou é enganado por um texto (site, e-mail, arquivo, tela) | texto de fora vai marcado como conteúdo; enviar uma mensagem ou um e-mail, mudar algo no GitHub ou por um comando e passar tarefa a outro agente mostram um cartão; sem resposta, é não. Cliques em Enviar, Comprar, Excluir e afins e atalhos perigosos só perguntam com **Pedir confirmação nas ações perigosas** ligado (de fábrica). As exceções estão nos [Limites conhecidos](#limites-conhecidos) |
 | Uma pessoa que fala pelo servidor | não alcança memória, e-mail, GitHub, WhatsApp, sensores, notas nem agenda; controla o PC só se estiver na lista, que vem vazia |
 | Um segredo colado na conversa | senhas, chaves, cartões e códigos saem do texto antes de ir para a nuvem (`model/segredos.py`) |
-| Dado particular indo para a nuvem | lembranças particulares, três dos cinco blocos da memória base, tela, arquivos, sensores e WhatsApp não vão para a Groq nem para o Gemini |
+| Dado particular indo para a nuvem | lembranças particulares, três dos cinco blocos da memória base, a imagem da tela, o conteúdo de arquivos, os sensores e o WhatsApp não vão para a Groq nem para o Gemini (imagens vão só se você escolher a **Visão** na nuvem; títulos de janelas e o que um comando ou o GitHub devolvem podem ir: veja a tabela abaixo) |
 | Outro usuário do Windows, ou a cópia do OneDrive | senhas de e-mail e tokens do GitHub fechados pelo Windows (DPAPI): só abrem neste PC e neste usuário |
 | Outro aparelho da rede | a ponte só escuta em `127.0.0.1` |
-| Um programa que lê `dados/ponte_local.json` | com aquela chave só se pede permissão e se avisa. Não dá para virar a ilha nem responder a um pedido |
+| Um programa que lê `dados/ponte_local.json` | com aquela chave só se pede permissão e se avisa. Não dá para virar a ilha nem responder a um pedido. Enquanto uma equipe do Escritório trabalha, o segredo dela também está em `dados/`, e com os dois dá para chamar as ferramentas da equipe |
 | O agente mudar as próprias permissões | ele não clica nem digita no painel, na ilha e nos apps |
 | Uma sessão do Claude lendo os dados do Jarvis | regras `deny` de leitura e escrita em `dados/`, `config_agente.*`, `.env*` e `~/.dizai` |
 | Ficar sem o controle do PC | qualquer tecla, clique ou movimento seu para o agente; mouse num canto da tela também |
@@ -27,16 +27,16 @@ O que o Jarvis protege, o que ele não protege, o que sai do PC e onde cada segr
 
 ## O que sai do PC, e para quem
 
-Com o modelo deste PC, a voz Faber e nenhum app ligado, a conversa não sai do computador.
+Com o modelo deste PC, a voz Faber, sem chave da nuvem nem do Gemini, sem o Claude e com o servidor de conversas desligado, a conversa não vai para nenhum modelo de fora. O clima, as cidades, o Spotify, o navegador e os apps ligados continuam usando a internet (veja a tabela). Com uma chave guardada, mesmo no modo Local, as pesquisas e as tarefas vão para a nuvem.
 
 | Quando | O que sai | Para quem |
 |---|---|---|
-| Conversa, skills ou tarefa na Groq ou no Gemini | as mensagens daquele histórico (separado do local), sem segredos; os blocos "Quem você é" e "Como você trabalha"; as lembranças não particulares; a hora; os títulos das tarefas abertas e dos avisos; o nome do app da frente; o que as skills respondem | Groq ou Google |
+| Conversa, skills ou tarefa na Groq ou no Gemini | as mensagens daquele histórico (separado do local), sem segredos; os blocos "Quem você é" e "Como você trabalha"; as lembranças não particulares; a hora; os títulos das tarefas abertas e dos avisos; o nome do app da frente; o que as skills respondem, inclusive títulos de janelas | Groq ou Google |
 | Pesquisa na internet | só a pergunta | Groq (ou quem estiver em **Consultas**) |
-| Claude na ilha, tarefa ou código | o texto, sem segredos, e os arquivos que ele abrir na pasta do trabalho | Anthropic |
+| Claude na ilha, tarefa ou código | o texto, sem segredos, as instruções (personalidade, notas do DEV RAG, guias) e os arquivos que ele abrir na pasta do trabalho | Anthropic |
 | Mídia | o pedido | Anthropic, ou a ferramenta de fora que você ligou |
 | Escritório | a tarefa, conforme o cartão. Gemini e Groq não leem arquivos | Anthropic, Google, Groq |
-| Voz Antonio, Francisca ou Thalita | o texto falado, sem segredos, sem mensagens do WhatsApp e sem os detalhes dos pedidos de permissão | Microsoft |
+| Voz Antonio, Francisca ou Thalita | o texto falado, sem segredos e sem mensagens do WhatsApp. Num pedido de permissão, o texto, o destinatário e o assunto de mensagens e e-mails ficam de fora; dos outros pedidos, o começo é falado, e pode ter o caminho de uma pasta | Microsoft |
 | Visão escolhida na nuvem | as imagens | o serviço escolhido |
 | E-mail | os pedidos da conta. O texto só vai a um modelo da nuvem se a conta permitir, e vem desligado | o seu provedor |
 | GitHub | os pedidos. O conteúdo só vai a um modelo da nuvem se você ligar | GitHub |
@@ -77,12 +77,15 @@ O painel nunca recebe o valor de uma chave guardada: só sabe se há uma. A list
 - **A ligação com o servidor de conversas não é cifrada** (TCP comum, em `controller/conexao.py`), e a API key vai nela. Use no próprio PC ou numa rede em que você confia.
 - **No modo Local, um endereço de outro computador** recebe tudo o que é particular, como se fosse este.
 - **Títulos de tarefas** criadas na conversa local vão junto quando a conversa passa para a nuvem.
+- **O que o modelo local leu** (um e-mail, um arquivo, a tela) pode ir dentro de uma tarefa, pesquisa ou criação que ele passa para a nuvem, mesmo de uma conta de e-mail sem essa permissão. Só é barrado o que a lista de palavras particulares reconhece (senha, CPF, endereço, salário e afins) e você não disse no pedido.
+- **O Claude trabalha, de fábrica, na pasta acima da pasta do Jarvis**, e lê o que está nela sem perguntar (fora o que as regras `deny` fecham). Se ali há coisa sua, aponte `"claude": {"pasta": "..."}` para outra pasta.
+- **Sem cartão:** clicar por coordenadas (skill `mouse`) não pergunta, e no modo Ultron uma mensagem que você pediu vai ao app do Claude sem perguntar, se não houver dúvida sobre a caixa.
 - **Rascunhos de e-mail** ficam em texto puro e continuam no disco depois de remover a conta.
 - **O registro** `dados/controle_pc.log` não guarda o texto digitado, só o número de letras, mas guarda comandos, endereços, buscas do Spotify e títulos de janelas.
 - **Os avisos "Senhor, ..." e o e-mail pela voz:** o resumo de um aviso, sem senhas, é falado. Com voz do Edge, passa pela Microsoft.
 - **Um pedido falso na ilha:** um programa na sua conta pode mostrar um pedido com a cara dos do Claude. O sim volta só para ele.
 - **Anexos:** programas são recusados, mas `.docm` e outros do Office com macros ainda passam, e o arquivo salvo não leva a marca "veio da internet".
-- **Agenda:** o × de um evento apaga sem perguntar.
+- **Agenda e notas:** o × de um evento apaga sem perguntar, e o agente também apaga eventos e notas sem cartão.
 - **Skills do projeto e `git`:** uma pasta com `.git` de outra pessoa pode ter configuração que roda programas.
 - **Regras de limpeza antigas** com "com.br" continuam valendo até serem salvas de novo.
 - Fechar o Claude Code, o WhatsApp Web e as vozes do Edge por dentro não é possível: valem os termos e a disponibilidade de cada serviço.
