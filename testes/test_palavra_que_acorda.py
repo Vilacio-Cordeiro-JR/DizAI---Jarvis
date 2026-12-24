@@ -1,6 +1,6 @@
 """A palavra que acorda o agente muda com a personalidade: com a Ultron valendo é "Ultron", e "Jarvis" sozinho não acorda.
 Não usam microfone, alto-falante nem internet.
-Rode na pasta _AgenteIA:  python testes/test_palavra_que_acorda.py -v"""
+Rode na pasta do projeto:  python testes/test_palavra_que_acorda.py -v"""
 import json
 import os
 import sys

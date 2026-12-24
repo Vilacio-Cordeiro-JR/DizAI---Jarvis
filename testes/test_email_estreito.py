@@ -1,6 +1,6 @@
 """Testes do app E-mail na largura da ilha (474x540, e até 360x260): um painel por vez, sem perder o que foi digitado e sem nada cortado.
 Tudo offscreen, com a ponte FALSA: nada sai deste PC. Com CAPTURAS=<pasta> no ambiente, guarda uma imagem de cada tela.
-Rode na pasta _AgenteIA:  python testes/test_email_estreito.py -v"""
+Rode na pasta do projeto:  python testes/test_email_estreito.py -v"""
 import os
 import sys
 import tempfile

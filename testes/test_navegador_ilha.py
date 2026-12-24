@@ -1,6 +1,6 @@
 """Testes do navegador da ilha (ilha/janela_navegador.py): a janela e o Chromium de verdade, com um site de mentira neste PC.
 Com CAPTURAS=<pasta> no ambiente, guarda uma imagem de cada tela.
-Rode na pasta _AgenteIA:  python testes/test_navegador_ilha.py -v"""
+Rode na pasta do projeto:  python testes/test_navegador_ilha.py -v"""
 import http.server
 import os
 import sys

@@ -1,5 +1,5 @@
 """A ordem do desenho no Reator, no Triângulo e no Ultron: o fundo, os ponteiros e, por cima deles, o núcleo.
-Rode na pasta _AgenteIA:  python testes/test_nucleo_relogio.py"""
+Rode na pasta do projeto:  python testes/test_nucleo_relogio.py"""
 import os
 import re
 import sys

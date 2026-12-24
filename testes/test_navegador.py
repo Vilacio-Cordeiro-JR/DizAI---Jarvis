@@ -1,5 +1,5 @@
 """Testes do navegador do Jarvis (model/apps/navegador.py) com um lançador FALSO: nada abre de verdade.
-Rode na pasta _AgenteIA:  python testes/test_navegador.py -v"""
+Rode na pasta do projeto:  python testes/test_navegador.py -v"""
 import sys
 import types
 import unittest

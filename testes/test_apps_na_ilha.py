@@ -1,6 +1,6 @@
 """Os apps por cima do painel da ilha: o agente, a ponte, a ilha e a janela do app são os de verdade, tudo offscreen.
 Com CAPTURAS=<pasta> no ambiente, guarda uma imagem de cada tela.
-Rode na pasta _AgenteIA:  python testes/test_apps_na_ilha.py -v"""
+Rode na pasta do projeto:  python testes/test_apps_na_ilha.py -v"""
 import os
 import subprocess
 import sys

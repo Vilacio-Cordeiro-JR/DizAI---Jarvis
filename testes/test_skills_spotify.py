@@ -1,5 +1,5 @@
 """Testes da skill spotify com uma janela FALSA, copiada da de verdade: nada abre nem toca.
-Rode na pasta _AgenteIA:  python testes/test_skills_spotify.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_spotify.py -v"""
 import unittest
 from unittest import mock
 

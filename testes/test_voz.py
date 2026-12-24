@@ -1,5 +1,5 @@
 """Testes da conversa por voz e do Claude na ilha. Não usam microfone, alto-falante, internet nem conta do Claude.
-Rode na pasta _AgenteIA:  python testes/test_voz.py -v
+Rode na pasta do projeto:  python testes/test_voz.py -v
 O teste com áudio de verdade só roda se os arquivos de voz já estiverem baixados (aba Voz da ilha)."""
 import hashlib
 import io

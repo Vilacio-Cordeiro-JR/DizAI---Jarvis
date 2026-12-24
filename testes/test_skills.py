@@ -1,4 +1,4 @@
-"""Testes das skills do agente. Rode na pasta _AgenteIA:  python testes/test_skills.py -v"""
+"""Testes das skills do agente. Rode na pasta do projeto:  python testes/test_skills.py -v"""
 import json
 import sys
 import tempfile

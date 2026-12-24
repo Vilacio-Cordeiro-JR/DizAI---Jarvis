@@ -1,5 +1,5 @@
 """Relógio-ilha: o que os orbs mostram, o calendário, o processo do relógio, a página do painel e o desenho.
-Nada aqui abre o relógio de verdade na tela. Rode na pasta _AgenteIA:  python testes/test_relogio.py -v"""
+Nada aqui abre o relógio de verdade na tela. Rode na pasta do projeto:  python testes/test_relogio.py -v"""
 import json
 import os
 import sys

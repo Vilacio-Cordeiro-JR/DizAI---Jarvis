@@ -1,6 +1,6 @@
 """Testes da conversa por turnos: quanto esperar, "uhum", continuar, corrigir, retomar e falar enquanto o modelo escreve.
 Não usam microfone, alto-falante, internet nem modelo: o som, o detector de fala e o modelo são falsos, e o tempo da escuta é o do som.
-Rode na pasta _AgenteIA:  python testes/test_conversa.py -v"""
+Rode na pasta do projeto:  python testes/test_conversa.py -v"""
 import json
 import os
 import sys

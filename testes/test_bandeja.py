@@ -1,5 +1,5 @@
 """Painel, ícone ao lado do relógio e um agente só. Cria o ícone de verdade por alguns segundos; a janela é de mentira.
-Rode na pasta _AgenteIA:  python testes/test_bandeja.py -v"""
+Rode na pasta do projeto:  python testes/test_bandeja.py -v"""
 import copy
 import json
 import os

@@ -1,5 +1,5 @@
 """As personalidades: guardar, editar, apagar, e qual vale agora.
-Rode na pasta _AgenteIA:  python testes/test_personalidades.py -v"""
+Rode na pasta do projeto:  python testes/test_personalidades.py -v"""
 import sys
 import tempfile
 import unittest

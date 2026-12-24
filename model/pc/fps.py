@@ -2,7 +2,7 @@
 #
 # O PresentMon só escuta os eventos que o próprio Windows registra a cada quadro apresentado (ETW). Ele não injeta nada no jogo,
 # não instala driver nem serviço, então o anti-cheat não é afetado. É o programa de linha de comando que se baixa em
-# github.com/GameTechDev/PresentMon/releases ("PresentMon-x.y.z-x64.exe") e se coloca em _AgenteIA\ferramentas\.
+# github.com/GameTechDev/PresentMon/releases ("PresentMon-x.y.z-x64.exe") e se coloca em ferramentas\.
 # Para ler os eventos sem ser administrador, o usuário do Windows precisa estar no grupo "Usuários de log de desempenho".
 #
 # Quem roda o PresentMon é o monitor na tela (ilha/overlay_monitor.py), só enquanto o item FPS está marcado. Ele grava o

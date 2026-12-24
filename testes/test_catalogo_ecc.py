@@ -1,5 +1,5 @@
 """Testes do catálogo do ecc (skills/catalogo_ecc). Nada é baixado nem executado, e os guias vão para uma pasta temporária.
-Rode na pasta _AgenteIA:  python testes/test_catalogo_ecc.py -v"""
+Rode na pasta do projeto:  python testes/test_catalogo_ecc.py -v"""
 import re
 import sys
 import tempfile

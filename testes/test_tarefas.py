@@ -1,5 +1,5 @@
 """Testes da pilha de tarefas e do agent router. Sem internet, sem servidor e sem conta do Claude.
-Rode na pasta _AgenteIA:  python testes/test_tarefas.py -v"""
+Rode na pasta do projeto:  python testes/test_tarefas.py -v"""
 import json
 import os
 import sys

@@ -1,5 +1,5 @@
 """Escritório: o cartão, os limites da equipe, o MCP do chefe, a cota de Gemini e Groq, a fila de permissões e a sala.
-Tudo com falsos: sem internet, sem conta e sem gastar cota. Rode na pasta _AgenteIA:  python testes/test_escritorio.py -v"""
+Tudo com falsos: sem internet, sem conta e sem gastar cota. Rode na pasta do projeto:  python testes/test_escritorio.py -v"""
 import copy
 import ctypes
 import json

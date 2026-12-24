@@ -1,5 +1,5 @@
 """Testes da escolha de modelo por papel (modelos.py). Não usa internet nem modelo de verdade.
-Rode na pasta _AgenteIA:  python testes/test_modelos.py -v"""
+Rode na pasta do projeto:  python testes/test_modelos.py -v"""
 import copy
 import json
 import os

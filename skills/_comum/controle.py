@@ -1,6 +1,6 @@
 # BASE DE SEGURANÇA DO CONTROLE DO PC — usada pelas skills teclado, mouse, tela, aplicativos, navegar e visao.
 #
-# Regras (config em _AgenteIA/dados/controle_pc.json, editável pelo painel):
+# Regras (config em dados/controle_pc.json, editável pelo painel):
 #   1. Desligado por padrão: nada acontece até alguém ligar "Permitir controle do PC" no painel.
 #   2. Pelo servidor, só os usuários da lista "usuariosPermitidos" podem pedir (lista vazia = ninguém).
 #      Quem escreve na ilha está neste PC e não precisa estar na lista.
@@ -8,7 +8,7 @@
 #      no próprio PC: na ilha ou, sem ela, numa caixa do Windows. Sem resposta, são recusadas.
 #   4. Failsafe do pyautogui: jogar o mouse num canto da tela interrompe a ação.
 #   5. Esc duas vezes, ou a pessoa mexer o mouse enquanto o agente está usando o PC, para o pedido (ver Vigia).
-#   6. Tudo fica registrado em _AgenteIA/dados/controle_pc.log (e no controle_pc.1.log, o anterior). Do que é digitado, só quantas letras.
+#   6. Tudo fica registrado em dados/controle_pc.log (e no controle_pc.1.log, o anterior). Do que é digitado, só quantas letras.
 
 import ctypes
 import re

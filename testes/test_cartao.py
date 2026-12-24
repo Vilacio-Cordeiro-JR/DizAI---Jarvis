@@ -1,6 +1,6 @@
 """Testes do cartão do que ficou pronto, dentro da conversa da ilha (ilha/telas/CartaoResultado.qml e ilha/telas/Conversa.qml).
 A ilha é a de verdade, sem janela na tela, e nenhum aviso do QML é aceito. Com JARVIS_CAPTURAS=pasta, guarda as telas lá.
-Rode na pasta _AgenteIA:  python testes/test_cartao.py -v"""
+Rode na pasta do projeto:  python testes/test_cartao.py -v"""
 import os
 import sys
 import tempfile

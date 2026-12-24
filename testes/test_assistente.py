@@ -1,6 +1,6 @@
 """Testes da skill de assistente: a fila de avisos, o que é importante, quando chamar, a interrupção e o "quer que eu siga?".
 Modelos, voz, presença e relógio falsos: não fala, não usa microfone, internet, o app do Claude nem a placa de vídeo.
-Rode na pasta _AgenteIA:  python testes/test_assistente.py -v"""
+Rode na pasta do projeto:  python testes/test_assistente.py -v"""
 import json
 import os
 import sys

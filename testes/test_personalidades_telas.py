@@ -1,5 +1,5 @@
 """As telas das personalidades: a lista com Adicionar na Memória base, a de cada relógio na página do Relógio, e as ações no painel.
-Rode na pasta _AgenteIA:  python testes/test_personalidades_telas.py -v
+Rode na pasta do projeto:  python testes/test_personalidades_telas.py -v
 Com CAPTURAS=<pasta>, guarda também as imagens das telas."""
 import os
 import sys

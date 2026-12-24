@@ -1,6 +1,6 @@
 """O que a pessoa está fazendo numa tela não se perde quando o agente manda os dados de novo: o que ela escreve, o foco do teclado, as
 respostas já dadas e o lugar na lista. Telas de verdade, offscreen, sem agente nem rede.
-Rode na pasta _AgenteIA:  python testes/test_telas_vivas.py -v"""
+Rode na pasta do projeto:  python testes/test_telas_vivas.py -v"""
 import copy
 import os
 import sys

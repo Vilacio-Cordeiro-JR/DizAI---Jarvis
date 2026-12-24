@@ -1,5 +1,5 @@
 """Testes das skills básicas (pasta skills/). Nenhum teste usa a internet: a rede é simulada.
-Rode na pasta _AgenteIA:  python testes/test_skills_basicas.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_basicas.py -v"""
 import inspect
 import re
 import sys
@@ -130,10 +130,20 @@ class TestHorario(Base):
 
 class TestLocalidade(Base):
     def test_padrao_e_definir(self):
+        ficha = contexto_agente.local.set(True)
+        self.addCleanup(contexto_agente.local.reset, ficha)
         self.assertIn("São Paulo", f("minhaLocalidade")())
         self.assertIn("definida como Curitiba", f("definirMinhaCidade")("curitiba"))
         self.assertIn("Curitiba", f("minhaLocalidade")())
         self.assertIn("Não encontrei", f("definirMinhaCidade")("Xyzlândia"))
+
+    def test_quem_fala_pelo_servidor_nao_muda_a_cidade(self):
+        ficha = contexto_agente.local.set(False)
+        try:
+            self.assertIn("Só quem está neste PC", f("definirMinhaCidade")("curitiba"))
+        finally:
+            contexto_agente.local.reset(ficha)
+        self.assertIn("São Paulo", f("minhaLocalidade")())
 
     def test_buscar_e_distancia(self):
         self.assertIn("Fonte: base offline", f("buscarCidade")("Rio"))

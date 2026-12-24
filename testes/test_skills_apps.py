@@ -1,5 +1,5 @@
 """Testes das skills aplicativos e navegar com janelas e pyautogui FALSOS: nada abre, fecha nem é clicado de verdade.
-Rode na pasta _AgenteIA:  python testes/test_skills_apps.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_apps.py -v"""
 import types
 import unittest
 from unittest import mock

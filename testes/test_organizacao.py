@@ -1,5 +1,5 @@
 """Organização das pastas: todo módulo importa, o que é da pessoa continua na raiz do projeto e toda tela citada existe.
-Rode na pasta _AgenteIA:  python testes/test_organizacao.py -v"""
+Rode na pasta do projeto:  python testes/test_organizacao.py -v"""
 import json
 import os
 import re

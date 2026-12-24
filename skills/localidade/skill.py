@@ -8,6 +8,7 @@ from pathlib import Path
 
 if str(Path(__file__).resolve().parents[1]) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import contexto_agente  # noqa: E402
 from _comum import cidades  # noqa: E402
 from model.ia.skills import parametros as _parametros  # noqa: E402
 
@@ -26,6 +27,8 @@ def minhaLocalidade():
 
 
 def definirMinhaCidade(cidade):
+    if not contexto_agente.local.get():
+        return "Só quem está neste PC muda a cidade do agente."
     c, aviso = cidades.buscarOuGeocodificar(cidade)
     if not c:
         return cidades.naoEncontrada(cidade, aviso)

@@ -1,6 +1,6 @@
 """Testes do WhatsApp da ilha: a caixa, a skill, as rotas para a nuvem fechadas e a janela, com uma página FALSA servida em 127.0.0.1.
 Nada fala com o WhatsApp de verdade. A parte da página é pulada sem o PySide6-WebEngine.
-Rode na pasta _AgenteIA:  python testes/test_whatsapp.py -v"""
+Rode na pasta do projeto:  python testes/test_whatsapp.py -v"""
 import json
 import os
 import re

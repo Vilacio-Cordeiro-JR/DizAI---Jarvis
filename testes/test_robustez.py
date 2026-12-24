@@ -1,5 +1,5 @@
 """Testes do que não pode acontecer: fila que morre, resposta trocada, histórico que cresce sem fim, dado que vaza ou se perde.
-Tudo falso: não usa a internet, a placa de vídeo, a voz nem a conta do Claude.   Rode na pasta _AgenteIA:  python testes/test_robustez.py -v"""
+Tudo falso: não usa a internet, a placa de vídeo, a voz nem a conta do Claude.   Rode na pasta do projeto:  python testes/test_robustez.py -v"""
 import json
 import os
 import socket

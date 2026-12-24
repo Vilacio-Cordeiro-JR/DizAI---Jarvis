@@ -1,5 +1,5 @@
 """Testes da skill cli com subprocess e PATH FALSOS: nenhum comando roda de verdade.
-Rode na pasta _AgenteIA:  python testes/test_skill_cli.py -v"""
+Rode na pasta do projeto:  python testes/test_skill_cli.py -v"""
 import json
 import subprocess
 import sys

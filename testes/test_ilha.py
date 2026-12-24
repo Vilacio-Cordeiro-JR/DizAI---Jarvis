@@ -1,5 +1,5 @@
 """Testes da ilha: ponte local, conversa local, permissões, gancho do Claude e instalador.
-Não abre janela nem usa internet, servidor ou mouse. Rode na pasta _AgenteIA:  python testes/test_ilha.py -v"""
+Não abre janela nem usa internet, servidor ou mouse. Rode na pasta do projeto:  python testes/test_ilha.py -v"""
 import json
 import os
 import socket

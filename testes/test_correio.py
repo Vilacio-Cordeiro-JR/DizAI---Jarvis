@@ -1,5 +1,5 @@
 """Testes das contas de e-mail (model/email/correio*.py), do app E-mail e da ponte dele, com serviços FALSOS: nada sai deste PC.
-Rode na pasta _AgenteIA:  python testes/test_correio.py -v"""
+Rode na pasta do projeto:  python testes/test_correio.py -v"""
 import base64
 import json
 import sys

@@ -1,5 +1,5 @@
 """Testes da limpeza de e-mail (model/email/limpeza.py, a skill limpeza_email e a tela), com uma caixa FALSA: nada é movido de verdade.
-Rode na pasta _AgenteIA:  python testes/test_limpeza.py -v"""
+Rode na pasta do projeto:  python testes/test_limpeza.py -v"""
 import time
 import unittest
 from unittest import mock

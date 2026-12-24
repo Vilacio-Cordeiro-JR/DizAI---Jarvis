@@ -1,7 +1,7 @@
 # SKILL — cli: rodar comandos de linha de comando liberados (git, dotnet, python, npm...) e ver a saída.
 # Ideias do CLI-Anything (github.com/HKUDS/CLI-Anything, Apache 2.0), sem usar o código nem o cli-hub dele:
 #   saída em JSON para o agente, ler antes de mudar, só programas de uma lista, argumentos em lista e nunca shell.
-# A lista fica em _AgenteIA/dados/cli.json (criada no primeiro uso; edite para liberar ou proibir mais coisas):
+# A lista fica em dados/cli.json (criada no primeiro uso; edite para liberar ou proibir mais coisas):
 #   "programas": { "git": { "leitura": [...], "leituraExata": [...], "proibidos": [...] }, ... }
 #     leitura       começos de comando que só leem e rodam sem perguntar (ex.: "status" vale para "status --short")
 #     leituraExata  comandos que só leem quando vêm sozinhos (ex.: "branch" lista, "branch nova" cria)
@@ -305,7 +305,7 @@ def rodarComando(programa, argumentos=None, pasta=""):
         if regras is None:
             raise controle.Bloqueado(f"'{nome}' não está na lista de programas liberados "
                                      f"({', '.join(sorted(c['programas'])) or 'nenhum'}). A pessoa pode liberar em "
-                                     "_AgenteIA/dados/cli.json")
+                                     "dados/cli.json")
         regra = proibido(argumentos, regras)
         if regra:
             raise controle.Bloqueado(f"'{nome} {regra}' é proibido nesta skill. Se for preciso, a pessoa faz no "

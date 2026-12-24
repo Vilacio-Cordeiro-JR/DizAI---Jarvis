@@ -1,5 +1,5 @@
 """Ultron desrespeitado: reconhece a ofensa, a gíria e o nome errado ditos a ele, corrige a pessoa e faz o pedido mesmo assim.
-Rode na pasta _AgenteIA:  python testes/test_ultron_afronta.py -v"""
+Rode na pasta do projeto:  python testes/test_ultron_afronta.py -v"""
 import sys
 import time
 import unittest

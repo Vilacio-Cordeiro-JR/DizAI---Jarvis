@@ -1,5 +1,5 @@
 """Testes do GitHub (model/apps/github.py), do app e da skill, com um GitHub FALSO: nada sai deste PC e nenhum token é de verdade.
-Rode na pasta _AgenteIA:  python testes/test_github.py -v"""
+Rode na pasta do projeto:  python testes/test_github.py -v"""
 import base64
 import email.message
 import io

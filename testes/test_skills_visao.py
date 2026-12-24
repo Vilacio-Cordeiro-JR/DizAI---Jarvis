@@ -1,6 +1,6 @@
 """Testes da skill visao com um modelo de visão FALSO e uma tela falsa (nada sai do PC).
 Precisa de Pillow; os testes de vídeo, PDF, Word e Excel são pulados se faltar a biblioteca.
-Rode na pasta _AgenteIA:  python testes/test_skills_visao.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_visao.py -v"""
 import base64
 import io
 import json

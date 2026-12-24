@@ -1,5 +1,5 @@
 """Dispensa: no modo Ultron, o que perguntava só por gasto começa sem perguntar, e o resto continua perguntando.
-Sem internet e sem mexer na tela. Rode na pasta _AgenteIA:  python testes/test_dispensa.py -v"""
+Sem internet e sem mexer na tela. Rode na pasta do projeto:  python testes/test_dispensa.py -v"""
 import inspect
 import json
 import threading

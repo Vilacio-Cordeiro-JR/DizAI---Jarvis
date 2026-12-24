@@ -1,6 +1,6 @@
 """O app GitHub numa área estreita, como dentro da ilha (AppGithub.qml e GithubAjustes.qml): nada cortado, nada por cima de nada e nada perdido.
 Não fala com o GitHub: os dados são de mentira.
-Rode na pasta _AgenteIA:  python testes/test_github_estreito.py -v      (com CAPTURAS=<pasta>, guarda as imagens das telas)"""
+Rode na pasta do projeto:  python testes/test_github_estreito.py -v      (com CAPTURAS=<pasta>, guarda as imagens das telas)"""
 import os
 import sys
 import tempfile

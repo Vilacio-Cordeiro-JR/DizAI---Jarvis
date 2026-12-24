@@ -1,5 +1,5 @@
 """Testes das skills de controle do PC (teclado, mouse, tela) com um pyautogui FALSO:
-nada é digitado nem clicado de verdade. Rode na pasta _AgenteIA:  python testes/test_skills_pc.py -v"""
+nada é digitado nem clicado de verdade. Rode na pasta do projeto:  python testes/test_skills_pc.py -v"""
 import sys
 import tempfile
 import types

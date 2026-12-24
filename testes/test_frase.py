@@ -1,5 +1,5 @@
 """Testes das respostas naturais: a frase do modelo em uso, as prontas quando ele não pode, e o cartão do que ficou pronto.
-Modelo falso: não usa a internet, a placa de vídeo nem a voz.   Rode na pasta _AgenteIA:  python testes/test_frase.py -v"""
+Modelo falso: não usa a internet, a placa de vídeo nem a voz.   Rode na pasta do projeto:  python testes/test_frase.py -v"""
 import os
 import sys
 import tempfile

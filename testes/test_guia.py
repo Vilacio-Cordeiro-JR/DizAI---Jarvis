@@ -1,5 +1,5 @@
 """Primeiros passos: a lista de contas e programas, os links, o estado de cada um e a página no painel. Sem internet e sem abrir navegador.
-Rode na pasta _AgenteIA:  python testes/test_guia.py -v
+Rode na pasta do projeto:  python testes/test_guia.py -v
 Com CAPTURAS=<pasta>, guarda também as imagens da tela."""
 import json
 import os

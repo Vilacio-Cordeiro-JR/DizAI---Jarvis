@@ -1,5 +1,5 @@
 """Memória de curto prazo, a conversa que vira lembrança, e o que um modelo da nuvem pode ver da memória.
-Tudo com modelos de mentira, em pastas temporárias. Rode na pasta _AgenteIA:  python testes/test_memoria_curta.py -v"""
+Tudo com modelos de mentira, em pastas temporárias. Rode na pasta do projeto:  python testes/test_memoria_curta.py -v"""
 import json
 import re
 import sys

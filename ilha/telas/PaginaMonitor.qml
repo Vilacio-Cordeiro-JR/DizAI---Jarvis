@@ -120,7 +120,7 @@ Rolagem {
                    + "Temperatura e voltagem do processador, coolers da placa-mãe, hotspot da placa e temperatura da RAM pedem o "
                    + "LibreHardwareMonitor aberto como administrador, com Options > Remote Web Server ligado. Prefira o IP 127.0.0.1: "
                    + "num IP da rede (192.168...), outros aparelhos da casa também conseguem ver os sensores. "
-                   + "O FPS vem do PresentMon (Intel), na pasta _AgenteIA\\ferramentas, com o seu usuário no grupo "
+                   + "O FPS vem do PresentMon (Intel), na pasta ferramentas do Jarvis, com o seu usuário no grupo "
                    + "\"Usuários de log de desempenho\" do Windows. Ele aparece com o monitor ligado e o jogo na janela da frente."
             Row {
                 width: parent.width

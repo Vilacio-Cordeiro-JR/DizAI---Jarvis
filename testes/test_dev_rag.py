@@ -1,4 +1,4 @@
-"""DEV RAG: a memória de código, ao lado da memória da pessoa. Rode na pasta _AgenteIA:  python testes/test_dev_rag.py -v"""
+"""DEV RAG: a memória de código, ao lado da memória da pessoa. Rode na pasta do projeto:  python testes/test_dev_rag.py -v"""
 import importlib.util
 import json
 import sys

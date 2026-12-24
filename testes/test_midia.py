@@ -1,6 +1,6 @@
 """Testes da criação de mídia: o briefing, o limite, a conferência do que o Claude escreve, o desenho e o modal da ilha.
 O Claude é falso (claude_midia_falso.py): nada de internet, conta ou cota. As mídias são geradas de verdade, em pastas temporárias.
-Rode na pasta _AgenteIA:  python testes/test_midia.py -v      Com JARVIS_CAPTURAS=pasta, guarda as telas e as mídias lá."""
+Rode na pasta do projeto:  python testes/test_midia.py -v      Com JARVIS_CAPTURAS=pasta, guarda as telas e as mídias lá."""
 import json
 import os
 import shutil

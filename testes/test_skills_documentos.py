@@ -1,5 +1,5 @@
 """Testes da skill documentos: o PDF é feito de verdade numa pasta temporária, e nada abre.
-Rode na pasta _AgenteIA:  python testes/test_skills_documentos.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_documentos.py -v"""
 import unittest
 from importlib.util import find_spec
 from pathlib import Path

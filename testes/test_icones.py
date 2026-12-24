@@ -1,5 +1,5 @@
 """Os ícones: os arquivos de recursos/marca, quem usa cada um e o que acontece quando faltam. Não abre janela na tela.
-Rode na pasta _AgenteIA:  python testes/test_icones.py -v"""
+Rode na pasta do projeto:  python testes/test_icones.py -v"""
 import ast
 import os
 import re

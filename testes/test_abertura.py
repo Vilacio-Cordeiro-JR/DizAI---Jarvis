@@ -1,5 +1,5 @@
 """O que não pode impedir o agente de abrir, e o que a pessoa vê quando ele não abre. Nenhuma janela de verdade.
-Rode na pasta _AgenteIA:  python testes/test_abertura.py -v"""
+Rode na pasta do projeto:  python testes/test_abertura.py -v"""
 import copy
 import io
 import os

@@ -1,5 +1,5 @@
 """Testes da skill email com contas FALSAS: nada é lido nem enviado de verdade.
-Rode na pasta _AgenteIA:  python testes/test_skills_email.py -v"""
+Rode na pasta do projeto:  python testes/test_skills_email.py -v"""
 import unittest
 
 from test_skills_pc import SKILLS, Base, contexto_agente, f

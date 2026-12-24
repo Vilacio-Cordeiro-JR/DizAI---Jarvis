@@ -1,5 +1,5 @@
 """Documentação: todo link interno, imagem e âncora de docs/ e do README.md existe. Sem internet.
-Rode na pasta _AgenteIA:  python testes/test_docs.py -v"""
+Rode na pasta do projeto:  python testes/test_docs.py -v"""
 import re
 import unittest
 from pathlib import Path

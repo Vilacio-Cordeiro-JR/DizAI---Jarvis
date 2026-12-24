@@ -1,6 +1,6 @@
 """Testes do agente sempre ouvindo: comandos sem modelo, "Precisa de mim?" e o que ele vê da tela.
 Não usam microfone, alto-falante, internet nem o PC de verdade: as ferramentas que mexem no PC são trocadas por falsas.
-Rode na pasta _AgenteIA:  python -m pytest testes/test_sempre_ouvindo.py -v"""
+Rode na pasta do projeto:  python -m pytest testes/test_sempre_ouvindo.py -v"""
 import os
 import sys
 import tempfile
@@ -44,7 +44,7 @@ class Base(unittest.TestCase):
         self.v = ControladorVoz(self.agente, self.config, criarEscuta=tv.EscutaFalsa, identidade=self.q,
                                 criarFala=lambda **kw: fala.Fala(carregar=lambda: lambda t: (t, 1),
                                                                  tocar=lambda a, t, p: self.faladas.append(a), **kw))
-        self.janela = {"app": "Code", "titulo": "nucleo.py - _AgenteIA", "pid": 1}
+        self.janela = {"app": "Code", "titulo": "nucleo.py - Jarvis", "pid": 1}
         self.v.olhar = lambda: self.janela
         self.v.noNavegador = lambda: False
         contexto_agente.voz = self.v

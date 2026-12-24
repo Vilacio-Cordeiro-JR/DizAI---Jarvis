@@ -1,5 +1,5 @@
 """Testes da skill codar: a pasta, os guias, a tarefa e a permissão. Sem internet e sem conta do Claude.
-Rode na pasta _AgenteIA:  python testes/test_codar.py -v"""
+Rode na pasta do projeto:  python testes/test_codar.py -v"""
 import importlib.util
 import json
 import os

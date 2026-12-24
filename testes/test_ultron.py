@@ -1,5 +1,5 @@
 """Modo Ultron: a personalidade, o humor, a voz, as lembranças marcadas, "Esquecer Ultron" e a luz dos relógios.
-Rode na pasta _AgenteIA:  python testes/test_ultron.py -v"""
+Rode na pasta do projeto:  python testes/test_ultron.py -v"""
 import json
 import sys
 import tempfile

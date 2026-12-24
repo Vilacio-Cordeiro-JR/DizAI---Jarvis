@@ -1,4 +1,4 @@
-"""Memória do agente (RAG local) com um modelo de embeddings de mentira. Rode na pasta _AgenteIA:  python testes/test_memoria.py -v"""
+"""Memória do agente (RAG local) com um modelo de embeddings de mentira. Rode na pasta do projeto:  python testes/test_memoria.py -v"""
 import hashlib
 import json
 import math
