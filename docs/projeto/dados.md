@@ -43,7 +43,7 @@ Para apagar qualquer um: desligue o agente pelo ícone, apague o arquivo e as c�
 | `gemini_cota.json` | pedidos do dia por modelo | não | só o arquivo |
 | `ponte_local.json` | porta e chave da ponte | só com o agente aberto | some ao fechar |
 | `ilha_posicao.json`, `monitor.json`, `fps.json` | posição e estado das janelas | não | só o arquivo |
-| `claude_ilha.json`, `claude_codigo.json`, `claude_escritorio_*.json` | configuração das sessões do Claude abertas pelo Jarvis | não | só o arquivo |
+| `claude_ilha.json`, `claude_codigo.json`, `claude_escritorio_*.json` | configuração das sessões do Claude abertas pelo Jarvis. O `_mcp.json` do Escritório leva o segredo da equipe, enquanto ela trabalha | o `_mcp.json`, sim | só o arquivo |
 | `capturas/` | as 30 últimas capturas de tela | sim | apague a pasta |
 | `midias/` | fotos e vídeos baixados com a sua permissão | talvez | apague a pasta |
 | `escritorio/` | rascunho das equipes | talvez | apague a pasta |

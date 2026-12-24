@@ -140,7 +140,7 @@ A lista de cada arquivo está em [Módulos](modulos.md).
 
 ## As sessões do Claude
 
-O agente abre o programa `claude` em sessões separadas, sempre com os ganchos da ilha e com as regras `deny` dos dados do Jarvis:
+O agente abre o programa `claude` em sessões separadas, sempre com as regras `deny` dos dados do Jarvis e, menos a de mídia, com os ganchos da ilha:
 
 | Sessão | Para que serve |
 |---|---|
@@ -148,7 +148,7 @@ O agente abre o programa `claude` em sessões separadas, sempre com os ganchos d
 | Tarefas | uma tarefa por vez, sem ver a conversa. É também a da skill `codar`, em que toda edição e todo comando perguntam |
 | Consultas | uma pergunta de fatos, se o Claude for o escolhido no painel |
 | Escritório | o chefe e os agentes Claude da equipe, com ferramentas limitadas pelo papel |
-| Mídia | uma criação, só com escrever e editar na pasta dela |
+| Mídia | uma criação, só com escrever e editar na pasta dela (com guias de fora ativados, também lê); sem ganchos: o que não foi liberado é negado |
 
 ## O servidor de conversas
 

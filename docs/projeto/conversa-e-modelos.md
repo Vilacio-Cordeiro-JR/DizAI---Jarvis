@@ -265,7 +265,7 @@ original nem nos projetos do app, e a original não muda. **Nova conversa** volt
 
 Com **Claude** escolhido na aba **Conversa**, você fala com o Claude Code deste PC (`model/ia/claude_local.py`), usando o programa oficial: o instalado no sistema ou o que vem com o app do Claude. Na primeira vez, clique em **Entrar** e faça o login no navegador. O login do app do Claude não serve para a ilha, e a ilha não lê nem guarda a sua senha ou o seu token.
 
-- O Claude trabalha na pasta do projeto (para trocar, `"claude": {"pasta": "..."}` em `config_agente.json`) e pede permissão na ilha. Sem resposta, o pedido é negado.
+- De fábrica, o Claude trabalha na pasta **acima** da pasta do Jarvis (para trocar, `"claude": {"pasta": "..."}` em `config_agente.json`) e pede permissão na ilha. Sem resposta, o pedido é negado.
 - As barras no topo mostram quanto dos limites do plano já foi usado e quando eles voltam. A consulta não gasta tokens, mas as conversas gastam o seu plano.
 - As ferramentas de arquivo do Claude não leem nem escrevem o que é do Jarvis: `dados/`, `config_agente.*`, `.env*` e `~/.dizai` (regras `deny` em toda sessão que ele abre). Um comando que você aprova ainda pode ler: veja [Segurança](seguranca.md#limites-conhecidos).
 - **Parar** interrompe a resposta, e a próxima mensagem continua a mesma conversa.
